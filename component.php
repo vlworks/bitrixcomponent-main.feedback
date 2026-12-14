@@ -146,7 +146,7 @@ if($arParams["USE_CAPTCHA"] == "Y")
         function yCaptcha() {
             const hashInput = document.querySelector('input[value="<?=$arResult['PARAMS_HASH']?>"]')
             const form = hashInput.parentElement;
-            const btn = form?.querySelector('button');
+            const btn = form?.querySelector('button[type="submit"]');
 
             btn?.addEventListener('click', (e) => {
                     if (!window.smartCaptcha) {
